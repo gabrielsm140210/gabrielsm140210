@@ -48,9 +48,8 @@ Foco principal nas linguagens que sustentam meus projetos de baixo nível, backe
 
 ---
 
-### 📊 Visão Geral no GitHub
+### 🧭 Foco Atual
 
-<div align="left">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=gabrielsm140210&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielsm140210&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-</div>
+* 🔭 **Construindo:** Repositórios práticos de cibersegurança e automação com Python.
+* 🤖 **Explorando:** Arquiteturas de chatbots inteligentes e integração de APIs de IA.
+* 💬 **Aberto a:** Projetos colaborativos, networking na área de TI e oportunidades de aprendizado.
